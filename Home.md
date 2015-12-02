@@ -1,0 +1,3 @@
+Welcome to the Darkefyre13.github.io wiki!
+
+this is simply a repository that i am using to teach myself html/css/javascript/php/jquery/etc...
